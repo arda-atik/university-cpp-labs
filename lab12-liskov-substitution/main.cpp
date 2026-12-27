@@ -32,7 +32,7 @@ void demonstrationOfArea(Rectangle &r) {
     cout << "Expected area: 50" << endl;
     cout << "Actual area: " << r.area() << endl;
 }
-
+ 
 int main() {
     Rectangle r;
     demonstrationOfArea(r);
